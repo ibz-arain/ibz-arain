@@ -35,7 +35,6 @@ Building internal software across operations, logistics, manufacturing, IT, and 
 - 20+ full-stack apps shipped
 - 1600+ active internal users
 - $360K+ in annual savings delivered
-###
 
 </td>
 <td width="50%" valign="top">
@@ -47,8 +46,8 @@ Jan 2026 – Present
 
 A fitness alarm app that requires camera-verified exercises to turn off the alarm.
 
-- 1000+ users in 50+ countries
-- 4.8 ★ App Store rating
+- 2000+ users
+- 4.8 ★ from 60+ reviews on the App Store & Play Store
 
 [![Gym Clock](https://img.shields.io/badge/Visit%20Gym%20Clock-gymclock.app-111827?style=for-the-badge&logo=google-play&logoColor=white)](https://gymclock.app)
 
@@ -114,9 +113,9 @@ A fitness alarm app that requires camera-verified exercises to turn off the alar
 ## Education
 
 **University of Windsor**  
-Bachelor of Science  
-Double Major in Computer Science and Biological Sciences 
-`2022 – 2026`
+Bachelor of Science (Honours)  
+Double Major in Computer Science and Biological Sciences  
+`Sep 2022 – Jun 2026`
 
 ---
 
